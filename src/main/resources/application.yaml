@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: PosSystem
+
+  profiles:
+    active: dev
+
+---
+
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+  datasource:
+    mysql:
+      url: jdbc:mysql://localhost:3306/pos_core
+      username: root
+      password: root
+      driver-class-name: com.mysql.cj.jdbc.Driver
